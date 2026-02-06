@@ -35,7 +35,7 @@ export default function AddDetailedLeadScreen() {
             "Business Loan": "BusinessLoanForm",
             // "Education Loan": "EducationLoanForm",
             // "Mortgage Loans": "MortgageLoanForm",
-            // "SME": "SMELoanForm",
+            "SME": "SMELoanForm",
             // "NRP Loan": "NRPLoanForm",
             // "Vehicle Loan": "VehicleLoanForm",
             "Loan Against Securities / MF": "LoanAgainstSecuritiesForm"

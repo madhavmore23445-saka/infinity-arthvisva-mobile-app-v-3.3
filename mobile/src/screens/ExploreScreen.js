@@ -85,7 +85,7 @@ const ExploreScreen = () => {
 
 const trending = [
     { title: 'Tax Saving Tips 2026', time: '5 min read', image: 'https://images.unsplash.com/photo-1554224155-1696413565d3?w=500&auto=format&fit=crop&q=60' },
-    { title: 'Choosing the Right Mutual Fund', time: '8 min read', image: 'https://images.unsplash.com/photo-1611974717482-aa8a6a284aa2?w=500&auto=format&fit=crop&q=60' },
+    { title: 'Choosing the Right Mutual Fund', time: '8 min read', image: 'https://cdn-icons-png.flaticon.com/512/2966/2966487.png' },
     { title: 'Understanding SIP Benefits', time: '4 min read', image: 'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=500&auto=format&fit=crop&q=60' }
 ];
 

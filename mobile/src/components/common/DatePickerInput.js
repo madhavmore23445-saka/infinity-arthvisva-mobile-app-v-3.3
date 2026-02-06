@@ -45,7 +45,7 @@ export default function DatePickerInput({ label, value, onChange, error, require
                 Platform.OS === 'ios' ? (
                     // iOS requires a Modal wrapper for a better bottom-sheet look or inline usage
                     // Here we use a modal to ensure it doesn't break layout
-                    <Modal transparent animationType="slide" visible={show}>
+                    <Modal transparent animationType="none" visible={show}>
                         <View style={styles.modalOverlay}>
                             <View style={styles.iosPickerContainer}>
                                 <View style={styles.iosHeader}>

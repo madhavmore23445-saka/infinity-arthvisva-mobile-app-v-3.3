@@ -69,7 +69,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   logo: {
-    height: 30,
+    height: 35,
     width: 120,
   },
   right: {

@@ -53,7 +53,7 @@ const CustomPicker = ({ label, value, options, onSelect, error, required }) => {
             </TouchableOpacity>
             {error && <Text style={styles.errorText}>{error}</Text>}
 
-            <Modal visible={modalVisible} transparent animationType="slide">
+            <Modal visible={modalVisible} transparent animationType="none">
                 <View style={styles.modalOverlay}>
                     <View style={styles.pickerModal}>
                         <View style={styles.pickerHeader}>
@@ -216,7 +216,8 @@ export default function BusinessLoanFormScreen() {
     const handleFinalSubmission = async () => {
         if (fileQueue.length === 0) {
             Alert.alert("Success", "Application Submitted!");
-            navigation.goBack();
+            // navigation.goBack();
+            navigation.navigate("LeadManagement")
             return;
         }
 
@@ -252,7 +253,9 @@ export default function BusinessLoanFormScreen() {
         }
         setIsSubmitting(false);
         Alert.alert("Success", "All documents uploaded successfully!");
-        navigation.goBack();
+         navigation.navigate("LeadManagement")
+        //  navigation.navigate("")
+        // navigation.goBack();
     };
 
     const renderStep1 = () => (
@@ -351,7 +354,7 @@ export default function BusinessLoanFormScreen() {
     return (
         <SafeAreaView style={styles.container}>
             <View style={styles.header}>
-                <TouchableOpacity onPress={() => step === 1 ? navigation.goBack() : setStep(1)} style={styles.backBtn}>
+                <TouchableOpacity onPress={() => step === 1 ? navigation.navigate("AddDetailedLead") : setStep(1)} style={styles.backBtn}>
                     <Ionicons name="arrow-back" size={24} color={theme.colors.text} />
                 </TouchableOpacity>
                 <View>

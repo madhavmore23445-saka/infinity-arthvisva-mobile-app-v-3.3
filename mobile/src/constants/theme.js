@@ -1,6 +1,6 @@
 export const theme = {
     colors: {
-        primary: '#1E40AF',      // Rich Royal Blue // red(#EF4444) // slight red(#F87171) // red pink(#FB7185) // #1E40AF // #2563EB
+        primary: '#0D9488',      // Rich Royal Blue // red(#EF4444) // slight red(#F87171) // red pink(#FB7185) // #1E40AF // #2563EB // #0D9488 // #1E40AF
         secondary: '#0F172A',    // Deep Slate (almost black)
         accent: '#F59E0B',       // Amber Gold
         background: '#F8FAFC',   // Cool Light Slate

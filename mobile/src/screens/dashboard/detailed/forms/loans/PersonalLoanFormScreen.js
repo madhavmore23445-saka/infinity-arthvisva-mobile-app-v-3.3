@@ -42,7 +42,7 @@ const CustomPicker = ({ label, value, options, onSelect, error }) => {
             </TouchableOpacity>
             {error && <Text style={styles.errorText}>{error}</Text>}
 
-            <Modal visible={modalVisible} transparent animationType="slide">
+            <Modal visible={modalVisible} transparent animationType="none">
                 <View style={styles.modalOverlay}>
                     <View style={styles.pickerModal}>
                         <View style={styles.pickerHeader}>
@@ -205,7 +205,7 @@ export default function PersonalLoanFormScreen() {
     return (
         <SafeAreaView style={styles.container}>
             <View style={styles.header}>
-                <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backBtn}>
+                <TouchableOpacity onPress={() => navigation.navigate("AddDetailedLead")} style={styles.backBtn}>
                     <Ionicons name="arrow-back" size={24} color={theme.colors.text} />
                 </TouchableOpacity>
                 <Text style={styles.headerTitle}>Personal Loan Form</Text>

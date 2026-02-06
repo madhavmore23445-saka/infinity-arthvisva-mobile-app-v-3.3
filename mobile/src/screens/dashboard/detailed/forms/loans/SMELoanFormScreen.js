@@ -332,7 +332,7 @@ export default function SMELoanFormScreen() {
     return (
         <SafeAreaView style={styles.container}>
             <View style={styles.header}>
-                <TouchableOpacity onPress={() => step === 1 ? navigation.goBack() : setStep(1)} style={styles.backBtn}>
+                <TouchableOpacity onPress={() => step === 1 ? navigation.navigate("AddDetailedLead") : setStep(1)} style={styles.backBtn}>
                     <Ionicons name="arrow-back" size={24} color={theme.colors.text} />
                 </TouchableOpacity>
                 <View>

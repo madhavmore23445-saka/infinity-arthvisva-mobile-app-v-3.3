@@ -18,6 +18,7 @@ import * as DocumentPicker from 'expo-document-picker';
 import theme from '../../../../../constants/theme';
 import { useNavigation } from '@react-navigation/native';
 import DatePickerInput from '../../../../../components/common/DatePickerInput';
+import { DashboardService } from '../../../../../services/dashboardService';
 // import DatePickerInput from '../../../../../components/common/DatePickerInput';
 
 const MAX_FILE_SIZE_BYTES = 200 * 1024; // 200KB
@@ -69,7 +70,7 @@ const CustomPicker = ({ label, value, options, onSelect, error }) => {
             </TouchableOpacity>
             {error && <Text style={styles.errorText}>{error}</Text>}
 
-            <Modal visible={modalVisible} transparent animationType="slide">
+            <Modal visible={modalVisible} transparent animationType="none">
                 <View style={styles.modalOverlay}>
                     <View style={styles.pickerModal}>
                         <View style={styles.pickerHeader}>
@@ -449,7 +450,7 @@ export default function HomeLoanFormScreen() {
     return (
         <SafeAreaView style={styles.container}>
             <View style={styles.header}>
-                <TouchableOpacity onPress={() => step === 1 ? navigation.navigate("LeadManagement") : setStep(1)} style={styles.backBtn}>
+                <TouchableOpacity onPress={() => step === 1 ? navigation.navigate("AddDetailedLead") : setStep(1)} style={styles.backBtn}>
                     <Ionicons name="arrow-back" size={24} color={theme.colors.text} />
                 </TouchableOpacity>
                 <View>

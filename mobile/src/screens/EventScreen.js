@@ -27,14 +27,14 @@ const EventScreen = () => {
                     <Text style={styles.title}>Knowledge Hub</Text>
                     <Text style={styles.subtitle}>Master your finances with expert insights</Text>
 
-                    <View style={styles.searchBar}>
+                    {/* <View style={styles.searchBar}>
                         <Ionicons name="search" size={20} color={theme.colors.textSecondary} />
                         <TextInput
                             placeholder="Search articles, guides..."
                             style={styles.searchInput}
                             placeholderTextColor={theme.colors.textSecondary}
                         />
-                    </View>
+                    </View> */}
                 </View>
 
                 {/* 🏷️ CATEGORIES */}
@@ -104,7 +104,7 @@ const articles = [
         category: 'WEALTH',
         time: '8 min read',
         author: 'Michael Chen',
-        image: 'https://images.unsplash.com/photo-1611974717482-aa8a6a284aa2?w=800&q=80',
+        image: 'https://cdn-icons-png.flaticon.com/512/741/741407.png',
         color: '#8B5CF6'
     },
     {
